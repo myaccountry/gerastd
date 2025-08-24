@@ -1,0 +1,15 @@
+[submodule "geradict"]
+	path = geradict
+	url = https://github.com/myaccountry/geradict
+[submodule "geralist"]
+	path = geralist
+	url = https://github.com/myaccountry/geralist
+[submodule "gerastr"]
+	path = gerastr
+	url = https://github.com/myaccountry/gerastr
+[submodule "geranode"]
+	path = geranode
+	url = https://github.com/myaccountry/geranode
+[submodule "gerasqd"]
+	path = gerasqd
+	url = https://github.com/myaccountry/gerasqd
