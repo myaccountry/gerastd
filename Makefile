@@ -48,4 +48,4 @@ clean_all: clean
 	$(MAKE) -C gerasqd/geraqueue clean
 	$(MAKE) -C gerasqd/geradeque clean
 
-.PHONY: static all install clean clean_all dependencies run_test
+.PHONY: static all install clean clean_all dependencies
